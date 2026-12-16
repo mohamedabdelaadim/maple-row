@@ -162,7 +162,6 @@ footer a{color:var(--pale);text-decoration:underline;text-underline-offset:3px;d
 @media(max-width:1000px){.finder,.plate{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){
   .film{height:440svh}
-  .poster,.frame video{object-position:var(--pos,40%) 50%;transition:object-position .9s}
   .menu{display:block}
   .top{flex-wrap:wrap;gap:0 10px;padding-block:8px}
   .top .mark{font-size:14px;letter-spacing:.18em}
@@ -186,4 +185,5 @@ footer a{color:var(--pale);text-decoration:underline;text-underline-offset:3px;d
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .frame video,.frame canvas,.cue{display:none}
+  .poster{object-position:var(--pos,40%) 50%}
 }

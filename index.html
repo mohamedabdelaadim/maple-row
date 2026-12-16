@@ -7,7 +7,8 @@
 <meta name="description" content="A fictional building of twelve homes on three levels in Vancouver's Mount Pleasant. Scroll to watch it being built. Demo concept by Mohamed Abdelaadim.">
 <meta name="theme-color" content="#0f0d0b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f0d0b'/%3E%3Cpath d='M6 9h20M6 16h20M6 23h20' stroke='%23ffd49a' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="/img/still-1.webp" imagesrcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" imagesizes="(max-aspect-ratio: 16/9) 178vh, 100vw" fetchpriority="high">
+<link rel="preload" as="image" href="/img/phone-1.webp" media="(max-width: 760px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/still-1.webp" imagesrcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" imagesizes="(max-aspect-ratio: 16/9) 178vh, 100vw" fetchpriority="high" media="not all and (max-width: 760px), (orientation: landscape)">
 </head>
 <body>
 <a class="skip" href="#residences">Skip the film</a>
@@ -25,7 +26,7 @@
 <main id="top">
 <section class="film" aria-label="The building going up">
   <div class="frame" role="group" aria-label="An empty block of dark earth with survey pegs and pink string under a big maple tree">
-    <img class="poster" src="/img/still-1.webp" srcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" fetchpriority="high">
+    <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/img/phone-1.webp"><img class="poster" src="/img/still-1.webp" srcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" fetchpriority="high"></picture>
     <video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
     <canvas aria-hidden="true"></canvas>
     <div class="shade" aria-hidden="true"></div>

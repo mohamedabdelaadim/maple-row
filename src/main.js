@@ -6,7 +6,8 @@ import "./style.css";
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const phone = matchMedia("(max-width: 760px)");
+const phone = matchMedia("(max-width: 760px) and (orientation: portrait)"); // gets the vertical film
+if (reduced) document.querySelector(".frame source").remove(); // reduced motion swaps the stills itself
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
 /* ---------- the film ---------- */
@@ -26,7 +27,7 @@ const STILLS = [
   "The finished building with glass balconies, warm lights and grasses",
   "The top floor living room with the balcony and maple on the left and a cream sofa on the right",
 ];
-const PAN = ["40%", "45%", "62%", "68%", "68%", "68%", "71%"];
+const PAN = ["40%", "45%", "62%", "68%", "68%", "68%", "55%"];
 const SHORT = [2486, 2457, 2457, 2457, 2457, 2457, 2457];
 
 const film = $(".film"), frame = $(".frame"), video = $("video"), canvas = $("canvas"), poster = $(".poster");
@@ -46,7 +47,7 @@ function setBeat(i) {
   find.classList.toggle("on", i === 6);
   find.tabIndex = i === 6 ? 0 : -1;
   frame.setAttribute("aria-label", STILLS[i]);
-  frame.style.setProperty("--pos", PAN[i]); // where a phone's narrow crop looks at each stage
+  frame.style.setProperty("--pos", PAN[i]); // where a phone's narrow crop looks at each still (reduced motion)
   if (reduced) {
     poster.srcset = `/img/still-${i + 1}-s.webp 1280w, /img/still-${i + 1}.webp ${SHORT[i]}w`;
     poster.src = `/img/still-${i + 1}.webp`;
