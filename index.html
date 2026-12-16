@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maple Row: twelve homes in Mount Pleasant (demo)</title>
+<meta name="description" content="A fictional building of twelve homes on three levels in Vancouver's Mount Pleasant. Scroll to watch it being built. Demo concept by Mohamed Abdelaadim.">
+<meta name="theme-color" content="#0f0d0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f0d0b'/%3E%3Cpath d='M6 9h20M6 16h20M6 23h20' stroke='%23ffd49a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="/img/still-1.webp" imagesrcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" imagesizes="(max-aspect-ratio: 16/9) 178vh, 100vw" fetchpriority="high">
+</head>
+<body>
+<a class="skip" href="#residences">Skip the film</a>
+<header class="top">
+  <a class="mark" href="#top">Maple Row</a>
+  <button class="menu mono" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#residences">Residences</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#brief">Your brief</a>
+  </nav>
+  <a class="pill" href="#brief">Save a brief</a>
+</header>
+
+<main id="top">
+<section class="film" aria-label="The building going up">
+  <div class="frame" role="group" aria-label="An empty block of dark earth with survey pegs and pink string under a big maple tree">
+    <img class="poster" src="/img/still-1.webp" srcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="" fetchpriority="high">
+    <video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <canvas aria-hidden="true"></canvas>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="words">
+      <h1>
+        <span class="on">Nothing here yet.</span>
+        <span>Ground broken.</span>
+        <span>Built in concrete.</span>
+        <span>Three levels up.</span>
+        <span>Travertine, brick, timber.</span>
+        <span>Twelve homes. All of them here.</span>
+        <span>Step inside.</span>
+      </h1>
+      <div class="lines">
+        <p class="on">A corner block in Mount Pleasant, one old maple, and survey pegs.</p>
+        <p>The slab is poured, with starter bars for every column.</p>
+        <p>Columns first, one still in its timber formwork.</p>
+        <p>The frame stands as high as it will ever be.</p>
+        <p>The walls go on, floor by floor, while the top is still welding.</p>
+        <p>Glass balconies, warm windows and grasses along the path.</p>
+        <p>The top floor living room, with the maple at the balcony.</p>
+      </div>
+      <a class="pill pale find" href="#residences" tabindex="-1">Find your floor</a>
+    </div>
+    <div class="cue mono" aria-hidden="true">Scroll to build<i></i></div>
+    <div class="hud">
+      <dl class="counters mono">
+        <div><dt>Day</dt><dd><b data-c="day">001</b> to 540</dd></div>
+        <div><dt>Levels</dt><dd><b data-c="levels">0</b>/3</dd></div>
+        <div><dt>Homes</dt><dd><b data-c="homes">00</b>/12</dd></div>
+        <div><dt>Built</dt><dd><b data-c="built">0</b>%</dd></div>
+      </dl>
+      <div class="stages">
+        <i class="progress" aria-hidden="true"></i>
+        <button aria-current="step" aria-label="Stage 1: the empty block">1</button>
+        <button aria-label="Stage 2: ground broken">2</button>
+        <button aria-label="Stage 3: built in concrete">3</button>
+        <button aria-label="Stage 4: three levels up">4</button>
+        <button aria-label="Stage 5: travertine, brick and timber">5</button>
+        <button aria-label="Stage 6: twelve homes">6</button>
+        <button aria-label="Stage 7: step inside">7</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light stone" id="residences">
+  <h2 data-reveal>Dirt to doors.</h2>
+  <div class="compare" style="--x:50%">
+    <img src="/img/still-1.webp" srcset="/img/still-1-s.webp 1280w, /img/still-1.webp 2486w" sizes="100vw" width="2486" height="1398" loading="lazy" alt="Day 1: the bare block under the maple">
+    <img class="after" src="/img/still-6.webp" srcset="/img/still-6-s.webp 1280w, /img/still-6.webp 2457w" sizes="100vw" width="2457" height="1382" loading="lazy" alt="Day 540: the finished building with glass balconies under the same maple">
+    <span class="tag mono l">Day 1</span><span class="tag mono r">Day 540</span>
+    <i class="handle" aria-hidden="true"></i>
+    <input type="range" min="0" max="100" value="50" aria-label="Compare the first day with the last">
+  </div>
+
+  <ul class="facts">
+    <li><b>12</b> homes</li>
+    <li><b>3</b> levels</li>
+    <li><b>64 to 148</b> m²</li>
+    <li><b>Winter 2028</b> completion</li>
+    <li class="mono">Sample figures</li>
+  </ul>
+
+  <h2 data-reveal>Find your floor.</h2>
+  <div class="finder">
+    <div class="building">
+      <img src="/img/still-6.webp" srcset="/img/still-6-s.webp 1280w, /img/still-6.webp 2457w" sizes="(max-width: 1000px) 100vw, 60vw" width="2457" height="1382" loading="lazy" alt="The finished three-level building from the street">
+      <svg viewBox="0 0 1600 900" aria-hidden="true">
+        <polygon data-level="2" points="540,240 700,148 960,62 1587,165 1587,362 960,310 820,326 540,375"/>
+        <polygon data-level="1" points="408,395 540,375 820,326 960,310 1587,362 1587,560 960,567 520,552 408,550"/>
+        <polygon data-level="G" points="408,575 960,603 1587,580 1590,738 900,808 512,712 408,662"/>
+      </svg>
+    </div>
+    <div class="levels">
+      <button data-level="2" aria-pressed="false"><b>Level 2</b><span>Up in the leaves, the four largest homes.</span></button>
+      <button data-level="1" aria-pressed="false"><b>Level 1</b><span>A floor above the street, balconies all round.</span></button>
+      <button data-level="G" aria-pressed="false"><b>Ground</b><span>Own doors onto the planted path.</span></button>
+    </div>
+  </div>
+  <div class="homes" hidden>
+    <h3 aria-live="polite"></h3>
+    <table>
+      <thead><tr><th scope="col">Home</th><th scope="col">Bed / bath</th><th scope="col" class="area">Inside</th><th scope="col">Price guide, CAD (sample)</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="plate" hidden>
+    <svg viewBox="0 0 400 280" role="img"></svg>
+    <div>
+      <h3 aria-live="polite"></h3>
+      <dl></dl>
+      <button class="brick add" aria-pressed="false">Add to my brief</button>
+    </div>
+  </div>
+</section>
+
+<section class="night" id="rooms">
+  <h2 data-reveal>Inside Maple Row.</h2>
+  <div class="track" tabindex="0" role="region" aria-label="Gallery, use the arrow keys">
+    <figure class="wide"><img src="/img/still-7.webp" srcset="/img/still-7-s.webp 1280w, /img/still-7.webp 2457w" sizes="90vw" width="2457" height="1382" loading="lazy" alt="Top floor living room with a cream sofa, open to the balcony and the maple"><figcaption>The top floor living room</figcaption></figure>
+    <figure><img src="/img/sofa.webp" width="920" height="1150" loading="lazy" alt="A cream curved sofa, timber table and floor lamp against a brick wall"><figcaption>Brick wall, low light</figcaption></figure>
+    <figure><img src="/img/maple.webp" width="920" height="1150" loading="lazy" alt="The maple trunk and leaves beyond the glass balcony rail"><figcaption>The maple at the balcony</figcaption></figure>
+    <figure><img src="/img/walls.webp" width="920" height="1150" loading="lazy" alt="Travertine piers, red brick and timber fins across three levels"><figcaption>Travertine, brick, timber</figcaption></figure>
+    <figure><img src="/img/garden.webp" width="920" height="1150" loading="lazy" alt="Grasses and a path between the maple and the ground floor"><figcaption>The path by the roots</figcaption></figure>
+  </div>
+  <div class="steer">
+    <p class="mono" aria-live="polite"><span class="count">1</span> / 5</p>
+    <button class="round prev" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="round next" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<section class="light paper" id="brief">
+  <h2 data-reveal>Save a residence brief.</h2>
+  <form novalidate>
+    <div class="wide">
+      <span class="label mono">Homes in your brief</span>
+      <ul class="chips"></ul>
+      <p class="none">No homes yet. <a href="#residences">Find your floor</a> and add one.</p>
+    </div>
+    <fieldset class="wide">
+      <legend class="label mono">Bedrooms</legend>
+      <label><input type="radio" name="beds" value="1"><span>1</span></label>
+      <label><input type="radio" name="beds" value="2"><span>2</span></label>
+      <label><input type="radio" name="beds" value="3"><span>3</span></label>
+      <label><input type="radio" name="beds" value="any"><span>Any</span></label>
+      <p class="error" id="e-beds"></p>
+    </fieldset>
+    <label class="field"><span class="label mono">Budget (CAD)</span>
+      <select name="budget"><option value="">Choose a budget</option><option>Under 800,000</option><option>800,000 to 1,200,000</option><option>1,200,000 to 1,600,000</option><option>Over 1,600,000</option></select>
+      <p class="error" id="e-budget"></p></label>
+    <label class="field"><span class="label mono">Timing</span>
+      <select name="timing"><option value="">Choose a time</option><option>Ready to buy now</option><option>Within a year</option><option>Around completion, 2028</option><option>Just looking</option></select>
+      <p class="error" id="e-timing"></p></label>
+    <label class="field"><span class="label mono">Name</span><input name="name" autocomplete="name"><p class="error" id="e-name"></p></label>
+    <label class="field"><span class="label mono">Email</span><input name="email" type="email" autocomplete="email" spellcheck="false"><p class="error" id="e-email"></p></label>
+    <button class="brick wide">Save brief</button>
+    <p class="saved wide" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer class="night">
+  <p class="mark">Maple Row</p>
+  <p>Twelve homes on three levels, Mount Pleasant, Vancouver. A fictional building; every area, price and date is a sample.</p>
+  <p>Film and pictures: AI-generated by Mohamed Abdelaadim. Not photographs of a real building.</p>
+  <p>Demo concept, designed &amp; developed by <a href="https://github.com/mohamedabdelaadim" rel="noopener" target="_blank">Mohamed Abdelaadim</a></p>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
