@@ -36,7 +36,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .shade{background:linear-gradient(180deg,#0f0d0ba6 0,#0f0d0b00 22%,#0f0d0b00 48%,#0f0d0bcc 100%);pointer-events:none}
 .words{position:absolute;left:var(--pad);right:var(--pad);bottom:176px;display:grid;justify-items:start;gap:14px}
 h1{display:grid;font:760 clamp(52px,8.4vw,140px)/.9 var(--display);font-stretch:72%;text-transform:uppercase;max-width:11.5em;text-shadow:0 2px 30px #0f0d0b80}
-h1 span,.lines p{grid-area:1/1;align-self:end;clip-path:inset(100% 0 -5% 0);visibility:hidden;transition:clip-path .7s cubic-bezier(.7,0,.2,1),visibility 0s .7s}
+h1 span,.lines p{grid-area:1/1;align-self:end;clip-path:inset(100% 0 -5% 0);visibility:hidden}
 h1 span.on,.lines p.on{clip-path:inset(-5% 0 -5% 0);visibility:visible;transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
 .lines{display:grid;max-width:34em;text-shadow:0 1px 12px #0f0d0b}
 .find{opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s,background-color .25s}
