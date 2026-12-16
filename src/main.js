@@ -130,7 +130,7 @@ function tick() {
   progress.style.transform = `scaleX(${time / DURATION})`;
   cue.style.opacity = clamp(1 - time);
   if (!reduced) burst(time);
-  header.classList.toggle("solid", film.getBoundingClientRect().bottom <= header.offsetHeight);
+  header.classList.toggle("solid", film.getBoundingClientRect().bottom <= header.offsetHeight + 200);
 }
 tick();
 
